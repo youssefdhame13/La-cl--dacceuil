@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101d2b">
+  <meta name="description" content="La Clé d'Accueil — gestion locative, conciergerie et services premium au Maroc.">
+  <title>La Clé d'Accueil | Gestion & Conciergerie au Maroc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home" aria-label="La Clé d'Accueil, accueil">
+    <span class="brand-mark">✦</span><span><strong>LA CLÉ D’ACCUEIL</strong><small>PROPERTY MANAGEMENT & CONCIERGERIE</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+  <nav id="nav">
+    <a href="#services" data-i18n="navServices">Nos services</a>
+    <a href="#premium" data-i18n="navPremium">Expérience Premium</a>
+    <a href="#owners" data-i18n="navOwners">Propriétaires</a>
+    <a href="#about" data-i18n="navAbout">Notre esprit</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+  <div class="language">
+    <button class="lang-button" id="langButton" aria-label="Changer la langue">FR⌄</button>
+    <div class="lang-menu" id="langMenu"><button data-lang="fr">Français</button><button data-lang="en">English</button><button data-lang="ar">العربية</button></div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow" data-i18n="heroEyebrow">L’art de recevoir, l’exigence du détail</p>
+    <h1 data-i18n="heroTitle">Votre bien entre de bonnes mains.<br><em>Vos voyageurs, au cœur de nos attentions.</em></h1>
+    <p class="hero-copy" data-i18n="heroCopy">Gestion locative, conciergerie et prestations premium, inspirées de l’hospitalité marocaine.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#contact" data-i18n="heroCta1">Confier mon logement</a>
+      <a class="btn btn-outline" href="#services" data-i18n="heroCta2">Découvrir nos services</a>
+    </div>
+    <div class="hero-note"><span>✧</span><span data-i18n="heroNote">Fès · Maroc · Déploiement national</span></div>
+  </div>
+  <div class="hero-caption">FÈS, MAROC <span>—</span> HOSPITALITÉ & SÉRÉNITÉ</div>
+</section>
+
+<section class="intro section-wrap">
+  <div class="intro-symbol">❧</div>
+  <p class="eyebrow" data-i18n="introEyebrow">LA CLÉ D’ACCUEIL</p>
+  <h2 data-i18n="introTitle">L’hospitalité marocaine,<br><em>dans chaque détail.</em></h2>
+  <p class="intro-text" data-i18n="introText">Nous accompagnons les propriétaires dans la gestion et la valorisation de leurs biens, tout en offrant aux voyageurs un séjour fluide, chaleureux et soigné.</p>
+</section>
+
+<section class="services section-wrap" id="services">
+  <div class="section-heading">
+    <div><p class="eyebrow" data-i18n="servicesEyebrow">UN ACCOMPAGNEMENT COMPLET</p><h2 data-i18n="servicesTitle">Nos services</h2></div>
+    <p data-i18n="servicesLead">Une présence attentive, de la première réservation à la dernière vérification.</p>
+  </div>
+  <div class="service-grid">
+    <article class="service-card">
+      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Intérieur raffiné d'un logement">
+      <div class="service-body"><span class="number">01</span><h3 data-i18n="service1Title">Gestion locative</h3><p data-i18n="service1Text">Création et suivi des annonces, gestion des réservations, échanges voyageurs et coordination des séjours.</p></div>
+    </article>
+    <article class="service-card">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Salon élégant préparé pour les voyageurs">
+      <div class="service-body"><span class="number">02</span><h3 data-i18n="service2Title">Accueil & hospitalité</h3><p data-i18n="service2Text">Accueil personnalisé, remise des clés, assistance voyageurs et petites attentions marocaines.</p></div>
+    </article>
+    <article class="service-card">
+      <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=85" alt="Salle de bain propre et soignée">
+      <div class="service-body"><span class="number">03</span><h3 data-i18n="service3Title">Ménage & préparation</h3><p data-i18n="service3Text">Nettoyage, préparation du linge, contrôle qualité et remise en état entre deux séjours.</p></div>
+    </article>
+    <article class="service-card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Maison contemporaine lumineuse">
+      <div class="service-body"><span class="number">04</span><h3 data-i18n="service4Title">Intendance immobilière</h3><p data-i18n="service4Text">Visites de contrôle, suivi des interventions et veille sur votre résidence en votre absence.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="premium" id="premium">
+  <div class="premium-image"></div>
+  <div class="premium-content">
+    <p class="eyebrow" data-i18n="premiumEyebrow">POUR UN SÉJOUR INOUBLIABLE</p>
+    <h2 data-i18n="premiumTitle">L’expérience<br><em>Premium</em></h2>
+    <p data-i18n="premiumText">Bien plus qu’un séjour : une expérience marocaine pensée autour de vos envies. Nos prestations complémentaires sont proposées sur demande et selon disponibilité.</p>
+    <div class="premium-list">
+      <div><span>✧</span><span data-i18n="premium1">Transfert aéroport & gare</span></div>
+      <div><span>✧</span><span data-i18n="premium2">Chauffeur privé</span></div>
+      <div><span>✧</span><span data-i18n="premium3">Excursions et visites privées</span></div>
+      <div><span>✧</span><span data-i18n="premium4">Petit-déjeuner marocain & chef à domicile</span></div>
+      <div><span>✧</span><span data-i18n="premium5">Hammam, bien-être & réservations</span></div>
+    </div>
+    <a class="btn btn-gold" href="#contact" data-i18n="premiumCta">Organiser mon expérience</a>
+  </div>
+</section>
+
+<section class="owners section-wrap" id="owners">
+  <div class="owners-copy">
+    <p class="eyebrow" data-i18n="ownersEyebrow">VOUS ÊTES PROPRIÉTAIRE ?</p>
+    <h2 data-i18n="ownersTitle">Votre logement mérite<br><em>une attention d’exception.</em></h2>
+    <p data-i18n="ownersText">Que vous possédiez un appartement, une maison ou un riad, nous adaptons notre accompagnement à votre bien et à vos objectifs.</p>
+    <ul>
+      <li data-i18n="ownerPoint1">Un interlocuteur pour coordonner votre logement</li>
+      <li data-i18n="ownerPoint2">Un suivi clair des séjours et des interventions</li>
+      <li data-i18n="ownerPoint3">Des prestations adaptées à vos besoins</li>
+    </ul>
+    <a class="btn btn-dark" href="#contact" data-i18n="ownersCta">Parler de mon logement</a>
+  </div>
+  <div class="owners-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Riad et intérieur chaleureux"></div>
+</section>
+
+<section class="serenity">
+  <div class="serenity-inner">
+    <p class="eyebrow" data-i18n="serenityEyebrow">MÊME EN VOTRE ABSENCE</p>
+    <h2 data-i18n="serenityTitle">La Clé Sérénité</h2>
+    <p data-i18n="serenityText">Une formule d’intendance pour les propriétaires qui souhaitent garder l’esprit tranquille : visites programmées, aération, vérifications visuelles et coordination des petits entretiens.</p>
+    <a href="#contact" class="text-link" data-i18n="serenityCta">Demander des informations <span>↗</span></a>
+  </div>
+</section>
+
+<section class="about section-wrap" id="about">
+  <div class="about-image"><img src="https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?auto=format&fit=crop&w=1200&q=85" alt="Architecture traditionnelle marocaine"></div>
+  <div class="about-copy"><p class="eyebrow" data-i18n="aboutEyebrow">NOTRE SIGNATURE</p><h2 data-i18n="aboutTitle">L’esprit de Fès,<br><em>le sens du service.</em></h2><p data-i18n="aboutText">Inspirée par l’art de recevoir de Fès, La Clé d’Accueil associe élégance, discrétion et sens du détail. Notre ambition : prendre soin des lieux comme de ceux qui les habitent, le temps d’un séjour ou toute l’année.</p><div class="signature">La Clé d’Accueil <span>✦</span></div></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div><p class="eyebrow" data-i18n="contactEyebrow">ÉCHANGEONS SUR VOTRE PROJET</p><h2 data-i18n="contactTitle">La première clé,<br><em>c’est votre message.</em></h2><p data-i18n="contactText">Propriétaire ou voyageur, décrivez-nous votre besoin. Nous reviendrons vers vous pour échanger sur la meilleure solution.</p>
+      <div class="contact-detail"><span>✉</span><span data-i18n="contactEmail">Adresse e-mail à renseigner</span></div>
+      <div class="contact-detail"><span>⌖</span><span>Fès, Maroc · Services selon zone d’intervention</span></div>
+    </div>
+    <form id="contactForm">
+      <label><span data-i18n="formName">Votre nom</span><input required name="name" placeholder=" "></label>
+      <label><span data-i18n="formEmail">Votre e-mail ou téléphone</span><input required name="reply" placeholder=" "></label>
+      <label><span data-i18n="formSubject">Vous êtes…</span><select name="subject"><option value="Propriétaire">Propriétaire</option><option value="Voyageur">Voyageur</option><option value="Partenaire">Partenaire</option></select></label>
+      <label><span data-i18n="formMessage">Votre message</span><textarea required name="message" rows="4"></textarea></label>
+      <button class="btn btn-gold" type="submit" data-i18n="formSend">Préparer mon message</button>
+      <p class="form-note" id="formNote" data-i18n="formNote">Le formulaire sera relié à votre adresse e-mail ou WhatsApp avant la mise en ligne.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><a class="footer-brand" href="#home">✦ LA CLÉ D’ACCUEIL</a><span data-i18n="footerLine">Gestion locative · Conciergerie · Services Premium — Maroc</span><span>© <span id="year"></span> La Clé d’Accueil</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
